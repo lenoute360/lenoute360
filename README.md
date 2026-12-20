@@ -1,16 +1,22 @@
-## Hi there 👋
+# 👋 Salut, moi c'est le noute !
 
-<!--
-**lenoute360/lenoute360** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Étudiant en BTS SIO SLAM et passionné
+par le développement informatique.
 
-Here are some ideas to get you started:
+## 💻 Langages & technologies
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+![Mes compétences](https://skillicons.dev/icons?i=html,css,sass,js,php,py,cs,mysql&theme=dark&perline=8)
+
+## 🛠️ Mes outils
+
+![Mes outils](https://skillicons.dev/icons?i=git,github,vscode,linux,windows,figma&theme=dark&perline=8)
+
+## 🚀 Mes projets
+
+- Daemon / mon site internet
+
+## 📚 Actuellement en apprentissage
+
+- Git et GitHub
+- Développement full-stack
+- Architecture logicielle
