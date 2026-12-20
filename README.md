@@ -1,4 +1,4 @@
-# 👋 Salut, moi c'est le noute !
+# </ Le noute>
 
 Étudiant en BTS SIO SLAM et passionné
 par le développement informatique.
